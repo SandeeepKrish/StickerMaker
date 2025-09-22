@@ -1,0 +1,9 @@
+node_modules/
+.env
+stkrmkr/build/
+backend/dist/
+backend/build/
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
